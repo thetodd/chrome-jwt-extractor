@@ -1,0 +1,12 @@
+{
+  "name": "JWT Extractor",
+  "description": "Detects and extracts JWTs from web pages from cookies and local and session storage.",
+  "version": "1.0",
+  "manifest_version": 3,
+  "permissions": ["cookies", "clipboardWrite"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": "icons/jwt-extractor-icon.png"
+  }
+}

@@ -1,0 +1,25 @@
+body {
+    min-width: 500px;
+}
+
+details {
+    margin: 10px 0;
+    max-width: 480px;
+    overflow-x: auto;
+}
+
+.claim-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 1em;
+}
+
+.claim-table th, .claim-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+.claim-table th {
+    background-color: #f2f2f2;
+    text-align: left;
+}
